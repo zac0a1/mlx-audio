@@ -70,6 +70,14 @@ server = [
     "webrtcvad-wheels>=2.0.14.post1",
 ]
 
+# One-voice server (mlx_audio.locked_server); use together with the tts extra
+locked-server = [
+    "fastapi>=0.95.0",
+    "uvicorn[standard]>=0.22.0",
+    "soundfile>=0.12",
+    "audiotsm>=0.1.2",
+]
+
 # STS (Speech-to-Speech) dependencies
 sts = [
     # The speech-to-speech pipeline's default responder loads an arbitrary chat
